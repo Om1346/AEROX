@@ -1,0 +1,23 @@
+# Dependencies and build output
+node_modules/
+dist/
+.vite/
+
+# Env files, logs, caches
+.env
+.env.*
+!.env.example
+*.local
+*.log
+__pycache__/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Large media: the site loads the .webp frames; these PNGs are only a fallback
+public/helmet_explosion/
+public/helmet_images/
+AEROX_TEXT_ADDED.mp4
