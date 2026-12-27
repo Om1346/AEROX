@@ -25,20 +25,20 @@ const SPEC_CARDS = [
     ]
   },
   {
-    id: "homologation",
+    id: "impact",
     index: "02",
-    metric: "FIM & ECE",
-    title: "FRHPhe-01 & 22.06 Dual Certified",
-    tag: "GRAND PRIX ACCREDITED",
+    metric: "5-ZONE",
+    title: "Multi-Density Impact Liner",
+    tag: "PROGRESSIVE EPS CORE",
     icon: Award,
     accent: "#3b82f6",
-    badge: "MOTOGP & WSBK HOMOLOGATED",
-    description: "Surpasses stringent FIM Grand Prix racing mandates for multi-directional oblique energy dissipation. Tested against high-velocity hemispherical and kerbstone anvils at impact velocities beyond 8.2 m/s.",
+    badge: "DUAL-DENSITY STRUCTURE",
+    description: "Five zones of progressive EPS sit between the carbon shell and the rider. Custom milled deceleration channels spread energy across the liner instead of concentrating it at a single point.",
     highlights: [
-      { label: "Rotational Safety", value: "< 2,750 rad/s²" },
-      { label: "Oblique Margin", value: "+48% Buffer" },
-      { label: "Visor Resistance", value: "Class 1 Steel Pen" },
-      { label: "Homologation ID", value: "FRH-2026-MO" }
+      { label: "Liner Zones", value: "5" },
+      { label: "Density Range", value: "45-75 g/L" },
+      { label: "EPS Core", value: "220 G" },
+      { label: "Structure", value: "Dual-Density" }
     ]
   },
   {

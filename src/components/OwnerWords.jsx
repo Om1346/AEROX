@@ -74,7 +74,7 @@ export default function OwnerWords() {
                     MODENA AUTOCLAVE NO. 01
                   </div>
                   <div className="font-mono text-[10px] text-neutral-400">
-                    Personally Certified & Serialized
+                    Personally Hand-Finished
                   </div>
                 </div>
               </div>

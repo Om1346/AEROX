@@ -16,7 +16,7 @@ const LAYERS = [
     id: 'core',
     name: 'Layer 02 // Multi-Density Progressive EPS Liner',
     material: '5-Zone Dual-Density Expanded Polystyrene',
-    spec: '45-75 g/L Density Gradient • ECE 22.06 Pass',
+    spec: '45-75 g/L Density Gradient',
     color: '#3b82f6',
     icon: Layers,
     desc: 'Custom CNC-milled deceleration zones absorb rotational and linear kinetic energy before reaching cervical spine.'
@@ -32,7 +32,7 @@ const LAYERS = [
   },
   {
     id: 'visor',
-    name: 'Layer 04 // Optical Class 1 Toric Visor Matrix',
+    name: 'Layer 04 // Optical Toric Visor Matrix',
     material: '3.2mm Optical Polycarbonate + Pinlock 120',
     spec: 'Zero Peripheral Refraction • Anti-Scratch Nanocoat',
     color: '#a855f7',
@@ -178,7 +178,7 @@ export default function BlueprintExplodedLayers() {
               strokeWidth="2.5"
             />
 
-            {/* Layer 04: Class 1 Toric Visor Aperture */}
+            {/* Layer 04: Toric Visor Aperture */}
             <path
               className={`blueprint-path blueprint-layer-3 ${activeLayer === 3 ? 'stroke-purple-400' : 'stroke-neutral-700'}`}
               d="M 240 140 C 260 130, 370 130, 440 150 C 460 200, 430 230, 390 240 C 330 250, 260 230, 240 180 Z"

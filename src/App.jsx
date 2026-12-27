@@ -10,6 +10,7 @@ import CompanyJourney from './components/CompanyJourney';
 import OwnerWords from './components/OwnerWords';
 import OfficialInfoAndContact from './components/OfficialInfoAndContact';
 import Footer from './components/Footer';
+import ConceptLabel from './components/ConceptLabel';
 
 export default function App() {
   const [introFinished, setIntroFinished] = useState(false);
@@ -18,6 +19,7 @@ export default function App() {
     <ScrollProvider locked={!introFinished}>
       {/* Aerodynamic Inspection Reticle & Magnetic Cursor */}
       <MagneticInspectionCursor />
+      <ConceptLabel />
 
       <main className="overflow-x-clip w-full max-w-full bg-black text-white relative min-h-screen">
         {/* 
@@ -67,11 +69,11 @@ export default function App() {
         <OwnerWords />
 
         {/* 
-          Section 5: Official Information & Bespoke Commission Portal
+          Section 5: Atelier network & concept project note
         */}
         <OfficialInfoAndContact />
 
-        {/* Official Legal & Registry Footer */}
+        {/* Footer with the fictional-brand notice */}
         <Footer />
       </main>
     </ScrollProvider>

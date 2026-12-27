@@ -1,6 +1,6 @@
 # AEROX CORSE
 
-A scroll-driven product site for a carbon-fibre motorcycle helmet. Scrolling rotates the helmet through 360°, then takes it apart and puts it back together.
+A concept project by [Om Kasar](https://omkasar-portfolio.vercel.app): a scroll-driven product site for a fictional carbon-fibre motorcycle helmet brand. Nothing is for sale. Scrolling rotates the helmet through 360°, then takes it apart and puts it back together.
 
 | 360° exterior | Exploded view |
 | --- | --- |
@@ -60,4 +60,4 @@ tailwind.config.js         Colours, fonts and animations
 
 - **Changing the frames:** name them `frame_0001.webp`, `frame_0002.webp` and so on, then update `TOTAL_FRAMES` in `HelmetScrollSequence.jsx` or `HelmetExplosionSequence.jsx`.
 - **PNG fallback:** the code falls back to PNG frames if the WebP ones fail to load. The PNGs are not in this repository because of their size.
-- **Demo forms:** the contact form and serial number lookup are front-end only. They show a simulated result and don't send or check anything.
+- **Fictional brand:** AEROX CORSE, its people, figures and history are invented for this concept.

@@ -44,7 +44,7 @@ export default function BrandReveal() {
             href="#contact"
             className="group px-8 py-4 rounded-full bg-white text-black font-semibold text-sm tracking-wide transition-all duration-300 hover:bg-neutral-200 hover:shadow-[0_0_30px_rgba(255,255,255,0.4)] flex items-center gap-2"
           >
-            <span>BESPOKE COMMISSION</span>
+            <span>ABOUT THIS SITE</span>
             <ArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
           </a>
           <a

@@ -150,7 +150,7 @@ export default function Navbar({ visible }) {
             href="#contact"
             className="group px-5 py-2.5 rounded-full bg-white text-black font-semibold text-xs tracking-wider transition-all duration-300 hover:bg-neutral-200 hover:shadow-[0_0_20px_rgba(255,255,255,0.4)] flex items-center gap-1.5 whitespace-nowrap shrink-0 cursor-pointer"
           >
-            <span className="whitespace-nowrap">COMMISSION SPEC</span>
+            <span className="whitespace-nowrap">ABOUT THIS SITE</span>
             <ArrowUpRight className="w-3.5 h-3.5 shrink-0 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
           </a>
         </div>
@@ -208,7 +208,7 @@ export default function Navbar({ visible }) {
             onClick={() => setMobileMenuOpen(false)}
             className="block py-2 hover:text-white"
           >
-            ATELIER & CONTACT
+            ATELIER
           </a>
           <div className="pt-2">
             <a
@@ -216,7 +216,7 @@ export default function Navbar({ visible }) {
               onClick={() => setMobileMenuOpen(false)}
               className="w-full py-3 rounded-full bg-white text-black font-semibold text-xs tracking-wider flex items-center justify-center gap-2"
             >
-              <span>COMMISSION SPEC</span>
+              <span>ABOUT THIS SITE</span>
               <ArrowUpRight className="w-3.5 h-3.5" />
             </a>
           </div>

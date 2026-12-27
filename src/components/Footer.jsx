@@ -1,23 +1,9 @@
-import React, { useState } from 'react';
-import { Shield, ArrowUp, CheckCircle, Search } from 'lucide-react';
+import React from 'react';
+import { Shield, ArrowUp } from 'lucide-react';
 
 export default function Footer() {
-  const [serialInput, setSerialInput] = useState('');
-  const [lookupResult, setLookupResult] = useState(null);
-
   const scrollToTop = () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
-  };
-
-  const handleSerialLookup = (e) => {
-    e.preventDefault();
-    if (!serialInput.trim()) return;
-    setLookupResult({
-      serial: serialInput.toUpperCase(),
-      status: "AUTHENTIC MONOCOQUE",
-      batch: "AUTOCLAVE RUN 24-B",
-      inspectionDate: "MODENA QC PASSED"
-    });
   };
 
   return (
@@ -37,44 +23,16 @@ export default function Footer() {
             <p className="text-xs text-neutral-400 font-sans leading-relaxed max-w-sm">
               Hyper-velocity cranial architecture engineered in Modena and Stuttgart. Zero compromises on composite purity, aerodynamic stability, and human protection.
             </p>
-            <div className="font-mono text-[11px] text-neutral-500">
-              ECE 22.06 • FIM FRHPhe-01 • SNELL M2025 • DOT FMVSS 218
-            </div>
           </div>
 
-          {/* Serial Registry Lookup Widget (4 cols) */}
+          {/* Concept project notice (4 cols) */}
           <div className="md:col-span-4 space-y-3">
             <div className="font-mono text-xs text-white uppercase tracking-wider">
-              VERIFY SERIAL NUMBER
+              CONCEPT PROJECT
             </div>
-            <p className="text-xs text-neutral-400 font-sans">
-              Enter your hand-engraved helmet monocoque serial to confirm authentic Modena autoclave pedigree.
+            <p className="text-xs text-neutral-300 font-sans leading-relaxed max-w-xs">
+              AEROX CORSE is a fictional brand. The products, people and figures on this site are invented, and nothing is for sale.
             </p>
-            <form onSubmit={handleSerialLookup} className="flex gap-2">
-              <input
-                type="text"
-                placeholder="e.g. AX-2026-084"
-                value={serialInput}
-                onChange={(e) => setSerialInput(e.target.value)}
-                className="w-full px-3.5 py-2 rounded-xl bg-neutral-900 border border-white/10 text-white font-mono text-xs focus:outline-none focus:border-blue-500"
-              />
-              <button
-                type="submit"
-                className="px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 border border-white/10 text-white text-xs font-mono transition-colors cursor-pointer"
-              >
-                <Search className="w-3.5 h-3.5" />
-              </button>
-            </form>
-            {lookupResult && (
-              <div className="p-3 rounded-xl bg-blue-950/40 border border-blue-500/30 font-mono text-[11px] space-y-1">
-                <div className="text-blue-400 flex items-center gap-1.5 font-bold">
-                  <CheckCircle className="w-3 h-3 text-blue-400" />
-                  {lookupResult.status}
-                </div>
-                <div className="text-neutral-300">SERIAL: {lookupResult.serial}</div>
-                <div className="text-neutral-400">{lookupResult.inspectionDate}</div>
-              </div>
-            )}
           </div>
 
           {/* Quick Links Column (3 cols) */}
@@ -87,7 +45,7 @@ export default function Footer() {
               <li><a href="#brand-reveal" className="hover:text-white transition-colors">Specifications</a></li>
               <li><a href="#journey" className="hover:text-white transition-colors">Our Journey</a></li>
               <li><a href="#founder" className="hover:text-white transition-colors">Founder's Words</a></li>
-              <li><a href="#contact" className="hover:text-white transition-colors">Official Information</a></li>
+              <li><a href="#contact" className="hover:text-white transition-colors">Ateliers</a></li>
             </ul>
           </div>
         </div>
@@ -95,7 +53,7 @@ export default function Footer() {
         {/* Bottom Bar: Copyright & Back To Top */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 font-mono text-xs text-neutral-500">
           <div>
-            © {new Date().getFullYear()} AEROX CORSE S.r.l. All rights reserved. Modena, Italy.
+            © {new Date().getFullYear()} Om Kasar. AEROX CORSE is a fictional brand.
           </div>
           <button
             onClick={scrollToTop}

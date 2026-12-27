@@ -38,11 +38,11 @@ const JOURNEY_MILESTONES = [
   {
     year: "2024",
     phase: "MASTERY",
-    title: "Acoustic Venturi & Class 1 Optics",
+    title: "Acoustic Venturi & Toric Optics",
     location: "Zurich Acoustic Labs",
     icon: Cpu,
     highlight: "14dB Sound Dampening",
-    description: "Sound engineers developed internal Helmholtz acoustic resonators tuned to dissipate high-frequency wind buffeting while maintaining audible engine RPM harmonics. Combined with a Class 1 distortion-free toric visor, rider fatigue dropped dramatically over endurance stints.",
+    description: "Sound engineers developed internal Helmholtz acoustic resonators tuned to dissipate high-frequency wind buffeting while maintaining audible engine RPM harmonics. Combined with a distortion-free toric visor, rider fatigue dropped dramatically over endurance stints.",
     stats: { metric: "-14 dB", label: "Acoustic Wind Roar Attenuation" },
     tag: "ACOUSTIC ENGINEERING"
   },
@@ -53,8 +53,8 @@ const JOURNEY_MILESTONES = [
     location: "Global Ateliers",
     icon: Sparkles,
     highlight: "Bespoke Cranial Scanning",
-    description: "The culmination of eight years of uncompromising development. Each helmet is now individually laser-scanned to the rider's cranial anatomy, cured with Toray T1100 aerospace fibers, and hand-finished with serial certification for discerning racers worldwide.",
-    stats: { metric: "100%", label: "Hand-Finished Serial Traceability" },
+    description: "The culmination of eight years of uncompromising development. Each helmet is now individually laser-scanned to the rider's cranial anatomy, cured with Toray T1100 aerospace fibers, and hand-finished for discerning racers worldwide.",
+    stats: { metric: "100%", label: "Hand-Finished Shells" },
     tag: "HORIZON STANDARD"
   }
 ];

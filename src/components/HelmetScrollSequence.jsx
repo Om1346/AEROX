@@ -301,7 +301,7 @@ export default function HelmetScrollSequence({ introFinished }) {
   } else if (scrollProgress >= 0.85 && scrollProgress < 0.99) {
     activeCallout = {
       tag: "PHASE 04 // VISUAL ACUITY",
-      title: "Class 1 Distortion-Free Toric Shield",
+      title: "Distortion-Free Toric Shield",
       desc: "190° panoramic horizontal peripheral acuity with integrated anti-scratch Pinlock MaxVision 120."
     };
   }
